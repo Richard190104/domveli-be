@@ -221,7 +221,7 @@
           "name": "Bordová vianočná girlanda z gulí 160 cm – 130 ozdôb",
           "image": "/user/shop/big/572_bordova-vianocna-girlanda-zo-130-ozdobnych-guli-160-cm---springos-ca0989.png",
           "url": "/bordova-vianocna-girlanda-z-guli-160-cm/",
-          "price": "37,90 €",
+          "price": "36,90 €",
           "oldPrice": "",
           "discount": ""
         },
@@ -229,7 +229,7 @@
           "name": "Zlatá vianočná girlanda z gulí 160 cm – 130 ozdôb",
           "image": "/user/shop/big/575_zlata-vianocna-girlanda-zo-130-ozdobnych-guli--dlzka-160-cm---springos-ca0982.jpg",
           "url": "/zlata-vianocna-girlanda-z-guli-160-cm/",
-          "price": "37,90 €",
+          "price": "34,90 €",
           "oldPrice": "",
           "discount": ""
         },
@@ -253,9 +253,25 @@
           "name": "LED svetelný záves 300 LED – 3 × 3 m, teplá biela, 8 režimov, IP44",
           "image": "/user/shop/big/303_teple-led-zavesne-svetla-pri-okne.png",
           "url": "/led-svetelny-zaves-300-led-3x3-m-tepla-biela/",
-          "price": "19,90 €",
-          "oldPrice": "",
-          "discount": ""
+          "price": "15,90 €",
+          "oldPrice": "19,90 €",
+          "discount": "AKCIA"
+        },
+        {
+          "name": "LED svetelný záves 300 LED – 3 × 3 m, studená biela, 8 režimov, ovládač",
+          "image": "/user/shop/big/306_led-svetelny-zaves-300-led---3--3-m--studena-biela--8-rezimov--ovladac.png",
+          "url": "/led-svetelny-zaves-300-led-3x3-m-studena-biela/",
+          "price": "15,90 €",
+          "oldPrice": "19,90 €",
+          "discount": "AKCIA"
+        },
+        {
+          "name": "LED svetelný záves 300 LED – 3 × 3 m, viacfarebný, 8 režimov, ovládač, IP44",
+          "image": "https://cdn.myshoptet.com/usr/www.domveli.sk/user/shop/big/300_farebna-led-svetelna-opona-v-obyvacke.png?ff=1&x=1024&y=768&q=85&ts=6ac68297&sg=161563f2",
+          "url": "/led-svetelny-zaves-300-led-3x3-m-viacfarebny/",
+          "price": "15,90 €",
+          "oldPrice": "19,90 €",
+          "discount": "AKCIA"
         }
       ]
     },
@@ -360,7 +376,7 @@
         {
           "name": "Vianočná hviezda na stromček 15 cm – zlatá, nerozbitná",
           "url": "/vianocna-hviezda-na-stromcek-15-cm-zlata/",
-          "price": "3,90 €",
+          "price": "2,90 €",
           "image": "/user/shop/big/336_vianocna-hviezda-na-stromcek-15-cm---zlata--nerozbitna.png",
           "oldPrice": "",
           "discount": ""
@@ -368,7 +384,7 @@
         {
           "name": "Vianočná magnólia na stromček 24 cm – červená, trblietavá",
           "url": "/vianocna-magnolia-na-stromcek-24-cm-cervena/",
-          "price": "2,90 €",
+          "price": "2,50 €",
           "image": "/user/shop/big/342_vianocna-cervena-poinsettia-s-detailmi.png",
           "oldPrice": "",
           "discount": ""
