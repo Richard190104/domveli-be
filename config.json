@@ -146,27 +146,27 @@
           "name": "Zimná rozprávka – vianočný set 30 bielych gulí, 12 vločiek a 6 m reťaze",
           "image": "images/set-zimna-rozpravka.webp",
           "url": "/zimna-rozpravka-vianocny-set/",
-          "price": "42,90 €",
-          "oldPrice": "44,70 €",
-          "discount": "",
+          "price": "40,90 €",
+          "oldPrice": "42,90 €",
+          "discount": "AKCIA",
           "includes": "30 bielych gulí, 12 snehových vločiek, reťaz 6 m"
         },
         {
           "name": "Zlatý stromček – vianočný set 500 LED + 46 zlatých ozdôb",
           "image": "images/set-zlaty-stromcek.webp",
           "url": "/zlaty-stromcek-500-led-46-ozdob-/",
-          "price": "54,90 €",
-          "oldPrice": "56,70 €",
-          "discount": "",
+          "price": "52,90 €",
+          "oldPrice": "54,90 €",
+          "discount": "AKCIA",
           "includes": "Reťaz 500 LED 40 m, 46 zlatých a zlatobielych gulí"
         },
         {
           "name": "Vianočná pohoda – set 4 obliečok na vankúše, škriatka a LED svetielok",
           "image": "images/set-vianocna-pohoda.webp",
           "url": "/vianocna-pohoda-vyhodny-set/",
-          "price": "29,90 €",
-          "oldPrice": "34,70 €",
-          "discount": "",
+          "price": "27,90 €",
+          "oldPrice": "29,90 €",
+          "discount": "AKCIA",
           "includes": "4 obliečky na vankúše, škriatok 42 cm, LED svetielka 10 m"
         },
         {
@@ -191,9 +191,9 @@
           "name": "Ľadové Vianoce – kompletný set LED osvetlenia domu",
           "image": "images/set-ladove-vianoce.webp",
           "url": "/vianocny-set-ladove-vianoce-osvetlenie-domu/",
-          "price": "104,90 €",
-          "oldPrice": "110,70 €",
-          "discount": "",
+          "price": "99,90 €",
+          "oldPrice": "104,90 €",
+          "discount": "AKCIA",
           "includes": "Cencúle 20 m, svetelná hadica 20 m, reťaz 40 m · studená biela"
         },
         {
@@ -213,25 +213,25 @@
           "name": "Vianočné LED cencúle 500 LED – 21,5 m, teplá biela + FLASH, časovač",
           "image": "images/vianocne-led-cencule-500-led-21-5-m-tepla-biela-s-flash-efek-1794522069239-wiepps.webp",
           "url": "/vianocne-led-cencule-500-led-21-5-m-tepla-biela-flash/",
-          "price": "51,90 €",
-          "oldPrice": "",
-          "discount": ""
+          "price": "48,90 €",
+          "oldPrice": "51,90 €",
+          "discount": "AKCIA"
         },
         {
           "name": "Bordová vianočná girlanda z gulí 160 cm – 130 ozdôb",
           "image": "/user/shop/big/572_bordova-vianocna-girlanda-zo-130-ozdobnych-guli-160-cm---springos-ca0989.png",
           "url": "/bordova-vianocna-girlanda-z-guli-160-cm/",
-          "price": "39,90 €",
-          "oldPrice": "",
-          "discount": ""
+          "price": "34,90 €",
+          "oldPrice": "39,90 €",
+          "discount": "AKCIA"
         },
         {
           "name": "Zlatá vianočná girlanda z gulí 160 cm – 130 ozdôb",
           "image": "/user/shop/big/575_zlata-vianocna-girlanda-zo-130-ozdobnych-guli--dlzka-160-cm---springos-ca0982.jpg",
           "url": "/zlata-vianocna-girlanda-z-guli-160-cm/",
-          "price": "36,90 €",
-          "oldPrice": "",
-          "discount": ""
+          "price": "33,90 €",
+          "oldPrice": "36,90 €",
+          "discount": "AKCIA"
         },
         {
           "name": "Vianočné LED svetielka FLASH 500 LED – 40 m, teplá biela + studený FLASH",
@@ -253,9 +253,9 @@
           "name": "LED svetelný záves 300 LED – 3 × 3 m, teplá biela, 8 režimov, IP44",
           "image": "/user/shop/big/303_teple-led-zavesne-svetla-pri-okne.png",
           "url": "/led-svetelny-zaves-300-led-3x3-m-tepla-biela/",
-          "price": "18,90 €",
-          "oldPrice": "",
-          "discount": ""
+          "price": "15,90 €",
+          "oldPrice": "18,90 €",
+          "discount": "AKCIA"
         },
         {
           "name": "LED svetelný záves 300 LED – 3 × 3 m, studená biela, 8 režimov, ovládač",
@@ -269,9 +269,9 @@
           "name": "LED svetelný záves 300 LED – 3 × 3 m, viacfarebný, 8 režimov, ovládač, IP44",
           "image": "https://cdn.myshoptet.com/usr/www.domveli.sk/user/shop/big/300_farebna-led-svetelna-opona-v-obyvacke.png?ff=1&x=1024&y=768&q=85&ts=6ac68297&sg=161563f2",
           "url": "/led-svetelny-zaves-300-led-3x3-m-viacfarebny/",
-          "price": "18,90 €",
-          "oldPrice": "",
-          "discount": ""
+          "price": "15,90 €",
+          "oldPrice": "18,90 €",
+          "discount": "AKCIA"
         }
       ]
     },
@@ -337,9 +337,9 @@
           "name": "Vianočné obliečky na vankúše 40 × 40 cm – soby a vianočné motívy, 4 ks",
           "image": "/user/shop/big/456-2_vianocne-obliecky-na-vankuse-40--40-cm---soby-a-vianocne-motivy--4-ks.jpg",
           "url": "/vianocne-obliecky-na-vankuse-springos-40x40-cm-4-ks/",
-          "price": "9,90 €",
-          "oldPrice": "",
-          "discount": ""
+          "price": "8,90 €",
+          "oldPrice": "9,90 €",
+          "discount": "AKCIA"
         },
         {
           "name": "LED svetelná reťaz na batérie 100 LED – 10 m, viacfarebná, IP44",
@@ -368,10 +368,10 @@
         {
           "name": "Vianočné ozdoby na stromček 40 ks – červené a zlaté, mix tvarov, nerozbitné",
           "url": "/vianocne-ozdoby-na-stromcek-40-ks-cervene/",
-          "price": "10,90 €",
+          "price": "9,90 €",
           "image": "/user/shop/big/312_vianocna-kolekcia-ozdob-40-kusov.png",
-          "oldPrice": "",
-          "discount": ""
+          "oldPrice": "10,90 €",
+          "discount": "AKCIA"
         },
         {
           "name": "Vianočná hviezda na stromček 15 cm – zlatá, nerozbitná",
@@ -408,10 +408,10 @@
         {
           "name": "Zlaté vianočné guľôčky na drôtikoch 6 zväzkov po 9 guľôčok - nerozbitné",
           "url": "/zlate-vianocne-gulocky-na-drotikoch-6-zvazkov/",
-          "price": "8,90 €",
+          "price": "7,90 €",
           "image": "/user/shop/big/357_zlate-vianocne-gulocky---6-zvazkov.png",
-          "oldPrice": "",
-          "discount": ""
+          "oldPrice": "8,90 €",
+          "discount": "AKCIA"
         },
         {
           "name": "Vianočné gule na stromček 30 ks – ružové, 4/5/6 cm, nerozbitné",
@@ -432,10 +432,10 @@
         {
           "name": "Vianočný škriatok 37 cm – sivý s bielou bradou",
           "url": "/vianocny-skriatok-37-cm-sivy/",
-          "price": "5,90 €",
+          "price": "4,90 €",
           "image": "/user/shop/big/417_9019-ca0072-skrzat-gnom-37-cm-m1.jpg",
-          "oldPrice": "",
-          "discount": ""
+          "oldPrice": "5,90 €",
+          "discount": "AKCIA"
         },
         {
           "name": "Červené vianočné guľôčky na drôtikoch 6 zväzkov po 9 guľôčok - nerozbitné",
@@ -472,10 +472,10 @@
         {
           "name": "Vianočné obliečky na vankúše 40 × 40 cm – červeno-čierne, 4 ks",
           "url": "/vianocne-obliecky-na-vankuse-40x40-4ks/",
-          "price": "9,90 €",
+          "price": "8,90 €",
           "image": "/user/shop/big/444-1_vianocne-obliecky-na-vankuse-40--40-cm---cerveno-cierne--4-ks.jpg",
-          "oldPrice": "",
-          "discount": ""
+          "oldPrice": "9,90 €",
+          "discount": "AKCIA"
         },
         {
           "name": "Vianočný návlek na stoličku – Mikulášska čiapka, 60 × 50 cm",
@@ -556,8 +556,9 @@
       "title": "Vianočné LED cencúle 500 LED – 20 m, teplá biela, 8 režimov",
       "image": "/user/shop/big/581-64_vianocne-led-cencule-springos-cl0501---500-led--20-m--tepla-biela--vonkajsie-vianocne-osvetlenie-ip44.png",
       "url": "/vianocne-led-cencule-20m-500-led-tepla-biela/",
-      "price": "49,90 €",
-      "oldPrice": ""
+      "price": "44,90 €",
+      "oldPrice": "49,90 €",
+      "discount": "AKCIA"
     },
     "footer": {
       "description": "Veríme, že výnimočnú atmosféru tvoria detaily. Jemné svetlo v okne, rozžiarený stromček či dekorácia, ktorá poteší pri každom pohľade. Objavte svoj vlastný spôsob, ako si skrášliť Vianoce."
